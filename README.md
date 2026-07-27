@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi there! 👋
 
-<!--
-**boitumelolindi-netizen/boitumelolindi-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Boitumelo Mahlangu, an aspiring SOC Analyst passionate about cybersecurity, threat detection, and incident response.
 
-Here are some ideas to get you started:
+## 👩‍💻 Currently Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Elastic Security (SIEM)
+- Metasploit
+- Python
+- Linux
+- Active Directory
+- Network Security
+
+## 🛠️ Skills
+
+- Python
+- SQL
+- Linux
+- Nmap
+- Metasploit
+- Elastic Security
+- TryHackMe
+- Git
+
+## 🎯 2026 Goals
+
+- Complete my Cybersecurity Bootcamp
+- Earn CompTIA Security+
+- Build a strong cybersecurity portfolio
+- Land my first SOC Analyst role
+
+Let's connect and build a safer digital world! 🚀
+
