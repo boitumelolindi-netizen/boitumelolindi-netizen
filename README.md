@@ -22,7 +22,7 @@ I'm Boitumelo Mahlangu, an aspiring SOC Analyst passionate about cybersecurity, 
 - TryHackMe
 - Git
 
-## 🎯 2026 Goals
+## 🎯 Goals
 
 - Complete my Cybersecurity Bootcamp
 - Earn CompTIA Security+
